@@ -6,7 +6,7 @@ The simulator runs from a single HTML file. The interface is in **Bulgarian**, s
 
 ## Run it
 
-1. Locate the `NylonLab-28.html` build. If you’re downloading it from GitHub, open the file and choose **Download raw file**.
+1. [Download NylonLab-28.html](https://github.com/rayray7777r/Nylon-Lab-2.8/raw/refs/heads/main/NylonLab-28.html). If the browser displays the source, open [the file on GitHub](./NylonLab-28.html) and choose **Download raw file**.
 2. Open the downloaded file in a WebGL-capable browser. Chrome on Android is a good starting point.
 3. Start with the built-in model. You can try every gesture below without importing anything.
 
